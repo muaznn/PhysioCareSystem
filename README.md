@@ -6,7 +6,7 @@ A role-based web application built with **Laravel** and **Livewire** to help phy
 
 ### Authentication & Role-Based Access Control (`RoleMiddleware`)
 - Separate **Admin** and **Therapist** portals with secure login, registration, password reset, and profile management.
-- **Therapist Account Approval:** Admins review pending therapist registrations and send automated approval emails (`TherapistApprovedMail`).
+- **Therapist Account Approval:** Admins review pending therapist registrations and send automated approval emails.
 
 ### Admin Portal
 - **Inventory & Item Management:** Full CRUD for physiotherapy equipment and consumables (e.g., TENS machines, ultrasound units, treadmills, resistance bands) with item image uploads.
@@ -24,8 +24,7 @@ A role-based web application built with **Laravel** and **Livewire** to help phy
 ## Tech Stack
 - **Back-End:** PHP, Laravel, Livewire, Eloquent ORM
 - **Front-End:** Blade Templates, HTML5, CSS3, JavaScript, Vite
-- **Database:** Relational SQL (Laravel Migrations & Seeders) — *[confirm: MySQL / SQLite]*
-- **Mail:** Laravel Mailable (`TherapistApprovedMail`)
+- **Database:** MySQL (Laravel Migrations & Seeders) 
 
 ## Architecture Overview
 ```text
