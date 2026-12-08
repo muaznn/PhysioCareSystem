@@ -21,11 +21,6 @@ A role-based web application built with **Laravel** and **Livewire** to help phy
 - **Usage History Management:** View, add, and update personal item usage records.
 - **Maintenance Ticketing:** Submit equipment damage reports with photo evidence and track ticket status.
 
-## My Contributions
-<!-- Highlight the exact modules/features you personally built so recruiters can immediately distinguish your work in this team project -->
-- **[Module Name, e.g., Submit & Manage Maintenance Requests]:** Built the database migrations, Eloquent models, controllers, and Blade views for [brief 1-line summary].
-- **[Second Contribution, e.g., Role Middleware / Report Printing / Seeders]:** Implemented [brief 1-line summary].
-
 ## Tech Stack
 - **Back-End:** PHP, Laravel, Livewire, Eloquent ORM
 - **Front-End:** Blade Templates, HTML5, CSS3, JavaScript, Vite
